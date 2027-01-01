@@ -1,0 +1,12 @@
+secrets.h
+*.bin
+*.elf
+*.map
+*.log
+.env*
+build/
+graphify-out/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
